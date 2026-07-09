@@ -1,0 +1,6 @@
+{
+  "name": "谢二两的幻想空间",
+  "description": "界面温馨、简洁、治愈系的个人博客网站。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
